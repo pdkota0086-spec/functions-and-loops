@@ -1,0 +1,33 @@
+<html>
+  <body>
+    <button onclick="mul(6,8)"> click it </button> <br><br>
+    <button onclick="pls(5,9,4)"> plus </button> <br><br>
+     <button onclick="minus(9,5)"> subtract </button> <br><br>
+    <button onclick="divide(7,42)">divide</button>
+    <p id="fg"></p>
+    <p id="tro"></p>
+    <p id="er"></p>
+    <p id="as"></p>
+    <script>
+        function mul(a,b)
+        {
+            document.getElementById("fg").innerHTML=a*b
+        }
+
+        function pls(a,b,c)
+        {
+            document.getElementById("tro").innerHTML=a+b+c
+        }
+
+        function minus(a,b)
+        {
+           document.getElementById("er").innerHTML=a+b
+        }
+
+        function divide(a,b)
+        {
+           document.getElementById("as").innerHTML=42/7
+        }
+    </script>
+  </body>
+</html>
